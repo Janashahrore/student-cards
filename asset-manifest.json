@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/student-cards/static/css/main.ba8f603b.css",
+    "main.js": "/student-cards/static/js/main.e9ed3726.js",
+    "index.html": "/student-cards/index.html",
+    "main.ba8f603b.css.map": "/student-cards/static/css/main.ba8f603b.css.map",
+    "main.e9ed3726.js.map": "/student-cards/static/js/main.e9ed3726.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ba8f603b.css",
+    "static/js/main.e9ed3726.js"
+  ]
+}
