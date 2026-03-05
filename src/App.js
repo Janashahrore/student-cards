@@ -1,23 +1,48 @@
-import logo from './logo.svg';
+import React from "react";
+import StudentCard from "./components/StudentCard";
 import './App.css';
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
+    <div className="container mt-5 p-5 " style={{background : "#FFBDBD"}}>
+      <div id="studentCarousel" className="carousel slide"  data-ride="carousel"  data-interval="false">
+
+        <div className="carousel-inner">
+
+          <div className="carousel-item active">
+            <StudentCard name="Sara" />
+          </div>
+
+          <div className="carousel-item">
+            <StudentCard name="Rama" />
+          </div>
+
+          <div className="carousel-item">
+            <StudentCard name="Mera" />
+          </div>
+
+        </div>
+
         <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
+          className="carousel-control-prev"
+          href="#studentCarousel"
+          role="button"
+          data-slide="prev"
         >
-          Learn React
+          <span className="carousel-control-prev-icon" />
         </a>
-      </header>
+
+        <a
+          className="carousel-control-next"
+          href="#studentCarousel"
+          role="button"
+          data-slide="next"
+        >
+          <span className="carousel-control-next-icon" />
+        </a>
+
+      </div>
     </div>
   );
 }
